@@ -6,3 +6,4 @@
 5. Perform actions in PoE that you expect to work, but it's not
 6. `Open data folder`, attach `logs.txt` to github issue
 
+Video tutorial [https://streamable.com/s7juh](https://streamable.com/s7juh)
