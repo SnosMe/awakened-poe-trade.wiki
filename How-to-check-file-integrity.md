@@ -1,6 +1,14 @@
+1. Compute hash for downloaded file
+    - Windows `certUtil -hashfile Awakened-PoE-Trade-Setup-1.0.0.exe SHA512`
+    - Linux `sha512sum Awakened-PoE-Trade-1.0.0.AppImage`
+2. Open "Build ID" link from table below, copy file hash under `sha512: FILE_HASH_TO_COPY`
+3. Open [CyberChef](https://gchq.github.io/CyberChef/#recipe=From_Base64('A-Za-z0-9%2B/%3D',true)To_Hex('None',0)). Paste copied hash to Input field
+4. Compare if hashes are equal. You don't need to look at every letter, the first or last five are enough. Because if the file is modified, the hash will change dramatically.
 
+Scroll down below the table to see a how-to screenshot.
 
 | Version | Build ID |
 |---------|----------|
 | 1.0.1  | [Windows](https://github.com/SnosMe/awakened-poe-trade/runs/616557631#step:6:1)<br>[Linux](https://github.com/SnosMe/awakened-poe-trade/runs/616557677#step:7:1) |
 | 1.0.0   | [Windows](https://github.com/SnosMe/awakened-poe-trade/runs/615959005#step:6:1)<br>[Linux](https://github.com/SnosMe/awakened-poe-trade/runs/615959038#step:7:1) |
+
