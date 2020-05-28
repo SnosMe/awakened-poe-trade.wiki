@@ -14,8 +14,8 @@
 ### Requirements
 
 - PoE display mode
-  - :heavy_check_mark: Windowed (DirectX11, Vulkan)
-  - :heavy_check_mark: Windowed Fullscreen (DirectX11, ~Vulkan~)
+  - :heavy_check_mark: Windowed (DirectX, Vulkan)
+  - :heavy_check_mark: Windowed Fullscreen (DirectX, ~Vulkan~)
   - :heavy_multiplication_x: Fullscreen
 - PoE language
   - :heavy_check_mark: English
