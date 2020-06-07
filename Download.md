@@ -14,8 +14,8 @@
 ### Requirements
 
 - PoE display mode
-  - :heavy_check_mark: Windowed (DirectX, Vulkan)
-  - :heavy_check_mark: Windowed Fullscreen (DirectX, ~Vulkan~)
+  - :heavy_check_mark: Windowed
+  - :heavy_check_mark: Windowed Fullscreen ([Vulkan note](https://github.com/SnosMe/awakened-poe-trade/issues/100#issuecomment-635589504))
   - :heavy_multiplication_x: Fullscreen
 - PoE language
   - :heavy_check_mark: English
