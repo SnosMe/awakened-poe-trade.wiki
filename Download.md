@@ -7,9 +7,9 @@
 
 | Download | Automatic update | Startup time |
 |----------|------------------|--------------|
-| [Windows (installer)](https://github.com/SnosMe/awakened-poe-trade/releases/download/v1.3.0/Awakened-PoE-Trade-Setup-1.3.0.exe) | :heavy_check_mark: | Fast |
-| [Windows (portable)](https://github.com/SnosMe/awakened-poe-trade/releases/download/v1.3.0/Awakened-PoE-Trade-1.3.0.exe) | :heavy_multiplication_x: | Slow |
-| [Linux](https://github.com/SnosMe/awakened-poe-trade/releases/download/v1.3.0/Awakened-PoE-Trade-1.3.0.AppImage) | :heavy_check_mark: | Fast |
+| [Windows (installer)](https://github.com/SnosMe/awakened-poe-trade/releases/download/v2.0.0/Awakened-PoE-Trade-Setup-2.0.0.exe) | :heavy_check_mark: | Fast |
+| [Windows (portable)](https://github.com/SnosMe/awakened-poe-trade/releases/download/v2.0.0/Awakened-PoE-Trade-2.0.0.exe) | :heavy_multiplication_x: | Slow |
+| [Linux](https://github.com/SnosMe/awakened-poe-trade/releases/download/v2.0.0/Awakened-PoE-Trade-2.0.0.AppImage) | :heavy_check_mark: | Fast |
 
 ### Requirements
 
