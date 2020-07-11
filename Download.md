@@ -19,7 +19,8 @@
   - :heavy_multiplication_x: Fullscreen
 - PoE language
   - :heavy_check_mark: English
-  - :heavy_multiplication_x: Portuguese, Russian, Thai, French, German, Spanish, Korean
+  - :heavy_check_mark: Russian
+  - :heavy_multiplication_x: Portuguese, Thai, French, German, Spanish, Korean
 - No Administrator rights required **(there are exceptions)**
 
 Neither Java nor the .NET Framework nor AHK are required
