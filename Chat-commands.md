@@ -22,3 +22,5 @@ Sent text: /invite UltraSkillPlayer
    - A: Open chat with `Enter`, and then press `ArrowUp` key two times.
 2. - Q: How to leave party?
    - A: Use `/kick MyCharacterName`, don't forget to update character name each time you create or change it.
+3. - Q: I want to chain commands and send them by one hotkey.
+   - A: This is not allowed by PoE ToS.
