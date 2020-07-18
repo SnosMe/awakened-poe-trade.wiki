@@ -1,4 +1,4 @@
-PATH OF EXILE - TERMS OF USE
+### PATH OF EXILE - TERMS OF USE ###
 
 https://www.pathofexile.com/legal/terms-of-use-and-privacy-policy
 
@@ -13,13 +13,13 @@ https://www.pathofexile.com/legal/terms-of-use-and-privacy-policy
 > g. Use any meta tags or other hidden text which incorporate Grinding Gear Games’ name or any of its intellectual property including trade marks.<br>
 > h. Perform in-game services during your use of the Website, Materials or Services for any form of compensation outside of PoE.
 
-Discord !macros
+### Discord !macros ###
 
 https://discord.gg/pathofexile
 
 > GGG is very strict about macros and automation. Your macro must follow this rule: a button must perform only one server action and it must perform that one single server action every time with no condition. If you have questions about what counts you are welcome to ask but questions about what GGG can detect are not acceptable. Please do not argue about what other games allow, GGG has their own rules.
 
-Chris Wilson
+### Chris Wilson ###
 
 https://www.reddit.com/r/pathofexile/comments/h123ac/hey_im_uri_marchand_ceo_cofounder_of_overwolf_ask/ftqmqh0
 
