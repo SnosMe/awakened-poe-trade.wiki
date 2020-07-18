@@ -15,6 +15,8 @@ https://www.pathofexile.com/legal/terms-of-use-and-privacy-policy
 
 Discord !macros
 
+https://discord.gg/pathofexile
+
 > GGG is very strict about macros and automation. Your macro must follow this rule: a button must perform only one server action and it must perform that one single server action every time with no condition. If you have questions about what counts you are welcome to ask but questions about what GGG can detect are not acceptable. Please do not argue about what other games allow, GGG has their own rules.
 
 Chris Wilson
