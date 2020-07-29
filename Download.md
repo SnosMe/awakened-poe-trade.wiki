@@ -27,3 +27,5 @@ Neither Java nor the .NET Framework nor AHK are required
 
 **NOTE: If you run PoE client as Admin, OS security boundaries take effect.
 In order for Awakened PoE Trade to have access to the PoE window, it must be started with Administrator rights.**
+
+**NOTE: Not compatible with "GeForce Now" and any other cloud gaming services that do not forward clipboard data.**
