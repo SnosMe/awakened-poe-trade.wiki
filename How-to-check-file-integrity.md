@@ -9,6 +9,8 @@
 
 | Version | Build ID |
 |---------|----------|
+| 2.4.0   | [Windows](https://github.com/SnosMe/awakened-poe-trade/runs/992416923#step:6:1)<br>[Linux](https://github.com/SnosMe/awakened-poe-trade/runs/992416935#step:7:1) |
+| 2.3.0   | [Windows](https://github.com/SnosMe/awakened-poe-trade/runs/861610919#step:6:1)<br>[Linux](https://github.com/SnosMe/awakened-poe-trade/runs/861610916#step:7:1) |
 | 2.2.0   | [Windows](https://github.com/SnosMe/awakened-poe-trade/runs/821800411#step:6:1)<br>[Linux](https://github.com/SnosMe/awakened-poe-trade/runs/821800368#step:7:1) |
 | 2.1.0   | [Windows](https://github.com/SnosMe/awakened-poe-trade/runs/809107683#step:6:1)<br>[Linux](https://github.com/SnosMe/awakened-poe-trade/runs/809107668#step:7:1) |
 | 2.0.0   | [Windows](https://github.com/SnosMe/awakened-poe-trade/runs/803099218#step:6:1)<br>[Linux](https://github.com/SnosMe/awakened-poe-trade/runs/803099195#step:7:1) |
